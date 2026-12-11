@@ -23,7 +23,7 @@ if not API_KEY:
 genai.configure(api_key=API_KEY)
 
 model = genai.GenerativeModel(
-    "gemini-3.5-flash",
+    "gemini-3.5-flash-lite",
     generation_config={
         "response_mime_type": "application/json"
     }
